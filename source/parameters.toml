@@ -1,0 +1,31 @@
+[numerics]
+order = 2
+NGC = 2 # number of ghost cells to use
+nStepMax = 1000000
+unsplit = true
+riemannSolver = 'hllc'
+limiter = "minmod"
+cfl = 0.8
+tMax = 1.0
+
+[physics]
+ndim = 2
+gamma = 1.66666666666666666
+smallPressure = 1.0e-12
+
+[io]
+outputFreqStep = 0 # positive integer. Negative or zero if not used
+outputFreqTime = 0.02 # positive real number. Negative or zero if not used
+outputHDF5 = true
+outputASCII = false
+
+[grid]
+Nx = 256 # number of cells
+Ny = 256 # number of cells
+Nz = 1 # number of cells
+xBeg =  0.0
+xEnd =  1.0
+yBeg =  0.0
+yEnd =  1.0
+zBeg =  0.0
+zEnd =  1.0
